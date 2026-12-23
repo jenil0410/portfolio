@@ -208,6 +208,50 @@ class PortfolioData
                 ],
                 'status' => 'A focused business application represented only through its known workflows.',
             ],
+            [
+                'slug' => 'quoteflow',
+                'number' => '06',
+                'name' => 'QuoteFlow',
+                'category' => 'Independent Product / Quotation & Order Management',
+                'summary' => 'A B2B quotation and sales order management system connecting customer enquiries, multi-item pricing, branded PDF quotes, follow-ups and order conversion.',
+                'url' => 'https://quote-flow-snowy-three.vercel.app/',
+                'capabilities' => [
+                    'Customer & product catalog',
+                    'Enquiry tracking',
+                    'Quotation builder & PDF export',
+                    'Sales order conversion',
+                    'Follow-up reminders',
+                    'Role-based access control',
+                    'Pipeline & revenue reporting',
+                ],
+                'technologies' => ['Laravel', 'PHP', 'Livewire', 'MySQL', 'Tailwind CSS', 'DomPDF'],
+                'scale' => 'large',
+                'intent' => 'Replace scattered spreadsheets and manual quote documents with one structured enquiry-to-order workflow.',
+                'architecture' => 'A role-scoped Laravel and Livewire business application linking customers, product pricing, enquiries, quotations, PDF generation and sales orders.',
+                'workflows' => [
+                    ['Customer', 'Enquiry', 'Quotation', 'PDF Export'],
+                    ['Quotation', 'Follow-up reminder', 'Sales Order'],
+                    ['Product catalog', 'Pricing & tax calculation', 'Reports'],
+                ],
+                'implementation' => 'Independently designed and developed with Laravel, PHP, Livewire, MySQL, Tailwind CSS and DomPDF, with automated cron follow-up reminders.',
+                'decisions' => [
+                    'End-to-end enquiry-to-order traceability',
+                    'Role-based permissions via Spatie Permission',
+                    'Server-rendered PDF quotation generation',
+                    'Scheduled follow-up reminder automation',
+                ],
+                'interfaceViews' => [
+                    'Dashboard',
+                    'Customers',
+                    'Products & pricing',
+                    'Enquiries',
+                    'Quotations & PDF',
+                    'Sales orders',
+                    'Reports',
+                    'Settings',
+                ],
+                'status' => 'A live independent product built to streamline B2B quoting, follow-ups and sales order conversion.',
+            ],
         ];
     }
 
@@ -241,6 +285,7 @@ class PortfolioData
             'nivaas' => ['Properties', 'Beds', 'Residents', 'Billing', 'Maintenance', 'Analytics'],
             'shilpshastra' => ['Artisans', 'Products', 'Marketplace', 'Orders', 'Payments'],
             'crystal-event-crm' => ['Events', 'Guests', 'Expenses', 'Notifications'],
+            'quoteflow' => ['Dashboard', 'Enquiries', 'Quotations', 'Sales Orders', 'Reports'],
         ];
     }
 

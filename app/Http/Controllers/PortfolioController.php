@@ -75,7 +75,7 @@ class PortfolioController extends Controller
     {
         $products = array_filter(
             PortfolioData::getProjects(),
-            fn ($p) => in_array($p['slug'], ['nivaas', 'shilpshastra'])
+            fn ($p) => in_array($p['slug'], ['nivaas', 'shilpshastra', 'quoteflow'])
         );
 
         return view('pages.portfolio.products', [
